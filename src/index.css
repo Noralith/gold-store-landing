@@ -1,1 +1,85 @@
 @import "tailwindcss";
+@import "./styles/tokens.css";
+
+/* ==============================
+   Global Base Styles
+============================== */
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-offset, 104px);
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 32px;
+    letter-spacing: 0;
+    text-align: right;
+  }
+
+  /* Typography */
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-heading);
+  }
+
+  /* Images */
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Buttons */
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  /* Links */
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* Keyboard Accessibility */
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary-active);
+    outline-offset: 4px;
+  }
+
+  /* Text Selection */
+
+  ::selection {
+    background-color: var(--color-secondary);
+    color: var(--color-foreground);
+  }
+
+  /* Reduced Motion */
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

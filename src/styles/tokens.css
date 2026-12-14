@@ -1,0 +1,128 @@
+@theme {
+  /* ==============================
+     Typography
+  ============================== */
+
+  --font-sans: "Vazirmatn Variable", Tahoma, sans-serif;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --text-body: 16px;
+  --text-body--line-height: 32px;
+
+  /* ==============================
+     Brand Colors
+  ============================== */
+
+  --color-primary: #b5947c;
+  --color-secondary: #e6d4c6;
+
+  /* ==============================
+     Background & Surface
+  ============================== */
+
+  --color-background: #fff9f4;
+  --color-surface: #ffffff;
+
+  /* ==============================
+     Text Colors
+  ============================== */
+
+  --color-foreground: #000000;
+  --color-heading: #171717;
+
+  /* ==============================
+     Interaction States
+  ============================== */
+
+  --color-primary-hover: #96745e;
+  --color-primary-pressed: #795b47;
+  --color-primary-active: #795b47;
+  --color-primary-container: #f5ebe3;
+
+  /* ==============================
+     Borders & Dividers
+  ============================== */
+
+  --color-border: #e6d4c6;
+  --color-divider: #e6d4c6;
+    /* ==============================
+     Layout
+  ============================== */
+
+  --container-site: 1120px;
+
+  /* ==============================
+     Spacing System
+  ============================== */
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+  /* ==============================
+     Section Spacing
+  ============================== */
+
+  --spacing-section: 80px;
+  --spacing-section-tablet: 64px;
+  --spacing-section-mobile: 48px;
+
+  /* ==============================
+     Page Gutters
+  ============================== */
+
+  --spacing-gutter-mobile: 16px;
+  --spacing-gutter-tablet: 24px;
+  --spacing-gutter-desktop: 40px;
+    /* ==============================
+     Border Radius
+  ============================== */
+
+  --radius-control: 6px;
+  --radius-card: 10px;
+  --radius-button: 10px;
+  --radius-image: 10px;
+  --radius-section: 10px;
+  --radius-pill: 9999px;
+
+  /* ==============================
+     Shadows
+  ============================== */
+
+  --shadow-header: 0 4px 16px rgba(121, 91, 71, 0.06);
+
+  --shadow-card: 0 2px 8px rgba(121, 91, 71, 0.08);
+
+  --shadow-feature: 0 4px 20px rgba(121, 91, 71, 0.12);
+
+  --shadow-button: 0 4px 12px rgba(121, 91, 71, 0.15);
+
+  /* ==============================
+     Motion & Easing
+  ============================== */
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  --ease-slider: cubic-bezier(0.65, 0, 0.35, 1);
+}
+:root {
+  /* Motion Duration */
+
+  --motion-fast: 150ms;
+  --motion-normal: 250ms;
+  --motion-medium: 300ms;
+  --motion-slow: 500ms;
+  --motion-slider: 900ms;
+}
