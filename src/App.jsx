@@ -1,26 +1,70 @@
+import Header from './components/layout/Header'
+import Container from './components/layout/Container'
+import Button from './components/ui/Button'
+import SectionTitle from './components/ui/SectionTitle'
+
 function App() {
   return (
-    <main
-      dir="rtl"
-      className="flex min-h-screen items-center justify-center bg-[#FFF9F5]"
-    >
-      <div className="text-center">
-        <h1 className="text-4xl font-bold text-[#B8947C]">
-          لندینگ فروشگاه طلا
-        </h1>
+    <div id="home">
+      <Header />
 
-        <p className="mt-4 text-lg text-gray-700">
-          پروژه با موفقیت راه‌اندازی شد
-        </p>
+      <main>
+        {/* Temporary Hero */}
 
-        <button
-          type="button"
-          className="mt-6 rounded-lg bg-[#B8947C] px-8 py-3 text-white transition-colors hover:bg-[#96745E]"
+        <section className="min-h-[80vh] py-section">
+          <Container>
+            <h1 className="text-3xl font-bold leading-[56px]">
+              ویترین طلافروشی شما، حالا در دنیای آنلاین!
+            </h1>
+
+            <div className="mt-xl">
+              <Button>
+                درخواست دمو و مشاوره
+              </Button>
+            </div>
+          </Container>
+        </section>
+
+        {/* Temporary Features */}
+
+        <section
+          id="features"
+          className="min-h-screen"
         >
-          درخواست مشاوره
-        </button>
-      </div>
-    </main>
+          <Container>
+            <SectionTitle>
+              امکانات و قابلیت‌ها
+            </SectionTitle>
+          </Container>
+        </section>
+
+        {/* Temporary About */}
+
+        <section
+          id="about"
+          className="min-h-screen"
+        >
+          <Container>
+            <SectionTitle>
+              درباره ما
+            </SectionTitle>
+          </Container>
+        </section>
+      </main>
+
+      {/* Temporary Footer */}
+
+      <footer
+        id="contact"
+        className="bg-secondary py-section"
+      >
+        <Container>
+          <h2 className="text-center text-xl font-bold">
+            تماس با ما
+          </h2>
+        </Container>
+      </footer>
+    </div>
   )
 }
 
