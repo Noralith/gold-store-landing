@@ -1,0 +1,130 @@
+
+/* =========================================
+   Site Footer
+========================================= */
+
+.site-footer {
+  width: 100%;
+  margin-top: 40px;
+  padding: 32px 0 28px;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-primary-pressed);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}
+
+/* Navigation */
+
+.site-footer__navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.site-footer__navigation a {
+  color: var(--color-surface);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color var(--motion-normal) var(--ease-standard);
+}
+
+.site-footer__navigation a:hover {
+  color: var(--color-primary);
+}
+
+/* Phone */
+
+.site-footer__phone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: var(--color-surface);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  direction: rtl;
+  transition: opacity var(--motion-normal) var(--ease-standard);
+}
+
+.site-footer__phone:hover {
+  opacity: 0.75;
+}
+
+/* Social Links */
+
+.site-footer__socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  direction: ltr;
+}
+
+.site-footer__socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: var(--color-surface);
+  text-decoration: none;
+  transition:
+    color var(--motion-normal) var(--ease-standard),
+    transform var(--motion-normal) var(--ease-standard);
+}
+
+.site-footer__socials a:hover {
+  color: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+.site-footer__socials svg {
+  display: block;
+}
+
+/* Tablet */
+
+@media (max-width: 767px) {
+  .site-footer {
+    margin-top: 32px;
+    padding: 24px 0 20px;
+  }
+
+  .site-footer__inner {
+    gap: 16px;
+  }
+
+  .site-footer__navigation {
+    gap: 16px 22px;
+  }
+
+  .site-footer__navigation a {
+    font-size: 12px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+  .site-footer__navigation {
+    gap: 14px;
+  }
+
+  .site-footer__navigation a {
+    font-size: 11px;
+  }
+
+  .site-footer__socials {
+    gap: 10px;
+  }
+}

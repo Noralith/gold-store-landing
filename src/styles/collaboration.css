@@ -1,0 +1,244 @@
+
+/* =========================================
+   Collaboration Section
+========================================= */
+
+.collaboration-section {
+  width: 100%;
+  margin-top: 64px;
+}
+
+/* Section Heading */
+
+.collaboration-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.collaboration-heading h2 {
+  flex-shrink: 0;
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 2;
+  text-align: center;
+}
+
+.collaboration-heading > span {
+  position: relative;
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.collaboration-heading > span:first-child::after,
+.collaboration-heading > span:last-child::before {
+  position: absolute;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  content: '';
+  transform: translateY(-50%);
+}
+
+.collaboration-heading > span:first-child::after {
+  left: 0;
+}
+
+.collaboration-heading > span:last-child::before {
+  right: 0;
+}
+
+/* Introduction */
+
+.collaboration-intro {
+  max-width: 100%;
+  margin: 20px auto 28px;
+  color: var(--color-foreground);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 2.2;
+  text-align: center;
+}
+
+/* Steps Layout */
+
+.collaboration-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 40px;
+  width: 100%;
+  padding: 0 8px;
+}
+
+.collaboration-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+/* Step Header */
+
+.collaboration-step__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 54px;
+  padding: 10px 12px;
+  border-radius: var(--radius-card);
+  background: var(--color-secondary);
+  color: var(--color-heading);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.9;
+  text-align: center;
+}
+
+/* Vertical Connector */
+
+.collaboration-step__connector {
+  display: block;
+  width: 1px;
+  height: 20px;
+  background: var(--color-secondary);
+}
+
+/* Description Card */
+
+.collaboration-step__body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 110px;
+  padding: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.collaboration-step__body p {
+  margin: 0;
+  color: var(--color-foreground);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 2.1;
+}
+
+/* Direction Arrows */
+
+.collaboration-step__arrow {
+  position: absolute;
+  top: 105px;
+  left: -32px;
+  width: 15px;
+  height: 15px;
+  border-top: 2px solid var(--color-secondary);
+  border-left: 2px solid var(--color-secondary);
+  transform: rotate(-45deg);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .collaboration-steps {
+    gap: 28px;
+    padding: 0;
+  }
+
+  .collaboration-step__header {
+    font-size: 13px;
+  }
+
+  .collaboration-step__body {
+    padding: 12px;
+  }
+
+  .collaboration-step__body p {
+    font-size: 12px;
+  }
+
+  .collaboration-step__arrow {
+    left: -22px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .collaboration-section {
+    margin-top: 48px;
+  }
+
+  .collaboration-heading {
+    gap: 10px;
+  }
+
+  .collaboration-heading h2 {
+    flex-shrink: 1;
+    font-size: 16px;
+  }
+
+  .collaboration-intro {
+    margin: 16px auto 24px;
+    font-size: 13px;
+    line-height: 2;
+    text-align: justify;
+  }
+
+  .collaboration-steps {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0 8px;
+  }
+
+  .collaboration-step__header {
+    min-height: 48px;
+    font-size: 14px;
+  }
+
+  .collaboration-step__body {
+    min-height: auto;
+    padding: 16px;
+  }
+
+  .collaboration-step__body p {
+    font-size: 13px;
+    line-height: 2.1;
+  }
+
+  .collaboration-step__arrow {
+    top: auto;
+    bottom: -19px;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 2px solid var(--color-secondary);
+    border-bottom: 2px solid var(--color-secondary);
+    transform: translateX(-50%) rotate(45deg);
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .collaboration-section *,
+  .collaboration-section *::before,
+  .collaboration-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

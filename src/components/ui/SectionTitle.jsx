@@ -4,7 +4,7 @@ function SectionTitle({ children, className = '' }) {
       className={`
         flex
         items-center
-        gap-[14px]
+        gap-3.5
         ${className}
       `}
     >
@@ -12,7 +12,7 @@ function SectionTitle({ children, className = '' }) {
 
       <span
         aria-hidden="true"
-        className="relative block h-[50px] w-[39px] shrink-0"
+        className="relative block h-12.5 w-9.75 shrink-0"
       >
         {/* Vertical Line */}
 
@@ -22,7 +22,7 @@ function SectionTitle({ children, className = '' }) {
             left-0
             top-0
             h-full
-            w-[2px]
+           w-0.5
             bg-secondary
           "
         />
@@ -32,10 +32,10 @@ function SectionTitle({ children, className = '' }) {
         <span
           className="
             absolute
-            left-[2px]
+            left-0.5
             top-1/2
-            h-[2px]
-            w-[27px]
+            h-0.5
+            w-6.75
             -translate-y-1/2
             bg-secondary
           "
@@ -48,7 +48,7 @@ function SectionTitle({ children, className = '' }) {
             absolute
             right-0
             top-1/2
-            size-[20px]
+            size-5
             -translate-y-1/2
             rounded-full
             bg-secondary

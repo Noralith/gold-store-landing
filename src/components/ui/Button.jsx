@@ -14,11 +14,11 @@ function Button({
         inline-flex
         items-center
         justify-center
-        min-h-[44px]
+        min-h-11
         rounded-button
         bg-primary
         px-md
-        py-[6px]
+        py-1.5
         text-base
         font-medium
         leading-8

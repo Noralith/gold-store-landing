@@ -83,3 +83,14 @@
     }
   }
 }
+/* Header Scroll Offset */
+
+:root {
+  --header-offset: 96px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-offset: 130px;
+  }
+}
